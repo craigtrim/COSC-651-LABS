@@ -9,17 +9,15 @@ The shared Python support is in `src/maintenance_course/`. Public cases, CSV fix
 | Week | Notebook | Student implementation |
 | --- | --- | --- |
 | 1 | [Three prompt versions](week-01/week-01.ipynb) | Prompt replies and comparisons in the notebook or your chosen files |
-| 2 | [Reflection and feedback](week-02/week-02.ipynb) | [week02.py](student_work/week02.py) |
-| 3 | [Bounded tool use](week-03/week-03.ipynb) | [week03.py](student_work/week03.py) |
-| 4 | [MCP and state](week-04/week-04.ipynb) | [week04.py](student_work/week04.py) |
-| 5 | [Evaluation](week-05/week-05.ipynb) | [week05.py](student_work/week05.py) |
-| 6 | [Planning and recovery](week-06/week-06.ipynb) | [week06.py](student_work/week06.py) |
-| 7 | [Agent collaboration](week-07/week-07.ipynb) | [week07.py](student_work/week07.py) |
-| 8 | [Integrated application](week-08/week-08.ipynb) | [week08.py](student_work/week08.py) |
+| 2 | [A support agent that reads policy](week-02/COSC-651-Week-02-B.ipynb) | A policy tool |
+| 3 | [An agent that reviews its replies](week-03/COSC-651-Week-03-B.ipynb) | A critic and a review loop |
+| 4 | [Choosing tools for an agent](week-04/COSC-651-Week-04-B.ipynb) | Tools for the store's systems and a shortlist |
+| 5 | [An agent that remembers](week-05/COSC-651-Week-05-B.ipynb) | An MCP server that keeps notes |
+| 6 | [Finding out how good your agent is](week-06/COSC-651-Week-06-B.ipynb) | A grader, one improvement and a judge |
+| 7 | [An agent that plans before it acts](week-07/COSC-651-Week-07-B.ipynb) | Plan checks and the code that carries out a plan |
+| 8 | [A support team](week-08/COSC-651-Week-08-B.ipynb) | Triage, research, drafting and review agents |
 
-![Week 3 context: the student agent, supplied support, shared inputs, optional model connections, and evaluation](week-03/context.png)
-
-[Week 3 diagram as SVG](week-03/context.svg). Python support filenames in the diagram are under `src/maintenance_course/`; the student implementation is under `student_work/`.
+Weeks 2 through 8 build one support agent for a store that sells event tickets, so keep each week's code. Each of those weeks also has a notebook ending in `A`, which is a demonstration and isn't graded. The store's data is in `data/store/`.
 
 ## Run the supplied checks
 
@@ -33,6 +31,6 @@ python -m maintenance_course.cli run --case D01 --output artifacts/readiness.jso
 
 Open the notebook for the assigned week from either the repository root or that week's folder. The notebook locates the shared sources in this checkout. Keep unfinished student functions disabled until you implement them.
 
-Google Colab and local Jupyter use the same source files and assignment requirements. Colab needs the checkout in its runtime filesystem; opening a notebook from GitHub alone does not transfer its companion files. After placing your checkout there, use `%pip` for the installation command above. Save source changes and evidence before the runtime disconnects. Week 2 also accepts a ZIP of this repository through its file picker.
+Google Colab and local Jupyter use the same source files and assignment requirements. Colab needs the checkout in its runtime filesystem; opening a notebook from GitHub alone does not transfer its companion files. After placing your checkout there, use `%pip` for the installation command above. Save source changes and evidence before the runtime disconnects.
 
 Fixture mode is the default. Its scripted responses check software behavior, not model quality. Follow the course setup guide before enabling live requests, and keep the model and settings fixed within each comparison. Never commit credentials.
