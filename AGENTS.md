@@ -10,4 +10,5 @@ This public repository contains the supplied support and unfinished student work
 - Put notebook instructions and explanations in concise Markdown cells immediately before the relevant code cells. Use plain headings, paragraphs, and lists. Keep code cells free of comments. Use blank lines to separate setup, message preparation, loop steps, tool execution, and output.
 - Fixture mode is the default. Live model calls require explicit selection and configured access. Preserve failures and disclose fixture, live, browser-assisted, and replay evidence accurately.
 - Keep credentials, environments, generated caches, and scratch artifacts out of Git.
+- Install the latest published `cosc-651-core` with `--upgrade` and no version pin in notebooks. Preserve compatibility bounds for other dependencies.
 - Run `python -m pytest` for supplied infrastructure changes. Execute notebook checks into separate temporary copies; keep intentional student work disabled.
