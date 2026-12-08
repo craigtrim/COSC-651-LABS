@@ -7,7 +7,7 @@ This public repository contains the supplied support and unfinished student work
 - Keep supplied baselines and scripted fixtures distinct from assessed student implementations and actual model runs.
 - Expected public labels belong in evaluation, outside model requests. Reserved cases, instructor solutions, grading records, and private worked answers do not belong in this repository.
 - Edit authored notebook cells and documentation directly. Do not generate or overwrite their content from scripts or templates. Preserve existing prompts and saved evidence.
-- Put notebook instructions and explanations in concise Markdown cells immediately before the relevant code cells. Use plain headings, paragraphs, and lists. Keep code cells well formatted and free of comments.
+- Put notebook instructions and explanations in concise Markdown cells immediately before the relevant code cells. Use plain headings, paragraphs, and lists. Keep code cells free of comments. Use blank lines to separate setup, message preparation, loop steps, tool execution, and output.
 - Fixture mode is the default. Live model calls require explicit selection and configured access. Preserve failures and disclose fixture, live, browser-assisted, and replay evidence accurately.
 - Keep credentials, environments, generated caches, and scratch artifacts out of Git.
 - Run `python -m pytest` for supplied infrastructure changes. Execute notebook checks into separate temporary copies; keep intentional student work disabled.
