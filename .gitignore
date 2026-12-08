@@ -8,5 +8,6 @@ __pycache__/
 .env.*
 .ipynb_checkpoints/
 artifacts/
+/solutions/
 build/
 dist/
