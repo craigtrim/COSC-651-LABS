@@ -6,6 +6,7 @@ This public repository contains the supplied support and unfinished student work
 - Preserve function signatures, case identifiers, scoring labels, tool boundaries, and decision budgets. Do not fill student TODOs during infrastructure maintenance.
 - Keep supplied baselines and scripted fixtures distinct from assessed student implementations and actual model runs.
 - Expected public labels belong in evaluation, outside model requests. Never track or publish reserved cases, instructor solutions, grading records, or private worked answers. Craig's local instructor solutions belong in `solutions/week-NN/`; ignore the entire `/solutions/` folder at the repository root.
+- Instructor solutions must be standalone Colab notebooks with the complete implementation in their cells. Use Markdown between code cells; do not make a Python script, a `__main__` driver, or another private solution file a prerequisite.
 - Edit authored notebook cells and documentation directly. Do not generate or overwrite their content from scripts or templates. Preserve existing prompts and saved evidence.
 - Put notebook instructions and explanations in concise Markdown cells immediately before the relevant code cells. Use plain headings, paragraphs, and lists. Keep code cells free of comments. Use blank lines to separate setup, message preparation, loop steps, tool execution, and output.
 - Fixture mode is the default. Live model calls require explicit selection and configured access. Preserve failures and disclose fixture, live, browser-assisted, and replay evidence accurately.
