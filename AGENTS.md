@@ -11,4 +11,5 @@ This public repository contains the supplied support and unfinished student work
 - Fixture mode is the default. Live model calls require explicit selection and configured access. Preserve failures and disclose fixture, live, browser-assisted, and replay evidence accurately.
 - Keep credentials, environments, generated caches, and scratch artifacts out of Git.
 - Install the latest published `cosc-651-core` with `--upgrade` and no version pin in notebooks. Preserve compatibility bounds for other dependencies.
+- Lab outcomes must be independent of the actual run date. Use date-format questions without calendar dates, and calculate deadlines from supplied case/reference dates rather than the computer's current date.
 - Run `python -m pytest` for supplied infrastructure changes. Execute notebook checks into separate temporary copies; keep intentional student work disabled.
