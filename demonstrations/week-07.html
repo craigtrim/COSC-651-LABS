@@ -53,13 +53,15 @@ CATALOG = {spec["name"]: spec for spec in store_api.get(f"{API}/tools").json()}
 CASE = load_json("store/week-07-cases.json")[4]
 
 
-def make_tool(name):
+def make_tool(spec):
     def call(**args):
-        return store_api.post(f"{API}/tools/{name}", json=args).text
+        return store_api.post(f"{API}/tools/{spec['name']}", json=args).text
 
-    spec = CATALOG[name]
     return StructuredTool.from_function(
-        func=call, name=name, description=spec["description"], args_schema=spec["parameters"]
+        func=call,
+        name=spec["name"],
+        description=spec["description"],
+        args_schema=spec["parameters"],
     )
 
 
@@ -76,13 +78,13 @@ def read_policy(topic: str) -> str:
 
 
 lookups = [
-    make_tool(n)
+    make_tool(CATALOG[n])
     for n in (
         "find_orders_by_customer", "get_order", "get_event", "get_event_changes"
     )
 ] + [read_policy]
 filing = [
-    make_tool(n)
+    make_tool(CATALOG[n])
     for n in (
         "request_refund", "start_transfer", "create_resale_listing", "escalate_case"
     )

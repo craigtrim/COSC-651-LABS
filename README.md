@@ -8,12 +8,12 @@ The [cosc-651-core package](https://pypi.org/project/cosc-651-core/) supplies th
 
 | Week | Demonstration | Lab notebook | Student implementation |
 | --- | --- | --- | --- |
-| 1 | [Claude Pro login](demonstrations/week-01.html) | [Three prompt versions](week-01/week-01.ipynb) | Prompt replies and comparisons in the notebook or your chosen files |
+| 1 | [Comparing prompt design and evidence](demonstrations/week-01.html) | [Three prompt versions](week-01/week-01.ipynb) | Prompt replies and comparisons in the notebook or your chosen files |
 | 2 | [Reading policy](demonstrations/week-02.html) | [A support agent that reads policy](week-02/COSC-651-Week-02-B.ipynb) | A policy tool |
 | 3 | [Reviewing a reply](demonstrations/week-03.html) | [An agent that reviews its replies](week-03/COSC-651-Week-03-B.ipynb) | A critic and a review loop |
 | 4 | [Checking a customer's claim](demonstrations/week-04.html) | [Choosing tools for an agent](week-04/COSC-651-Week-04-B.ipynb) | Tools for the store's systems and a shortlist |
 | 5 | [Reading notes through MCP](demonstrations/week-05.html) | [An agent that remembers](week-05/COSC-651-Week-05-B.ipynb) | An MCP server that keeps notes |
-| 6 | [Judging with policy evidence](demonstrations/week-06.html) | [Finding out how good your agent is](week-06/COSC-651-Week-06-B.ipynb) | A grader, one improvement and a judge |
+| 6 | [Measuring and improving an agent](demonstrations/week-06.html) | [Finding out how good your agent is](week-06/COSC-651-Week-06-B.ipynb) | A grader, one improvement and a judge |
 | 7 | [Planning before filing](demonstrations/week-07.html) | [An agent that plans before it acts](week-07/COSC-651-Week-07-B.ipynb) | Plan checks and the code that carries out a plan |
 | 8 | [One agent and a team](demonstrations/week-08.html) | [A support team](week-08/COSC-651-Week-08-B.ipynb) | Triage, research, drafting and review agents |
 
