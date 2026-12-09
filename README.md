@@ -29,7 +29,7 @@ Open a weekly lab notebook in Colab or local Jupyter and run its setup cells in 
 
 Each notebook also installs the libraries needed that week. Its adapter and bundled resources work without cloning this repository or downloading companion files. Claude Code installation, your Claude Pro login, and the course API key remain in the notebook setup where needed.
 
-See the [package documentation](https://craigtrim.github.io/cosc-651-core/) for adapter and resource examples. Save your code and run outputs before a Colab runtime disconnects.
+See the [package documentation](https://craigtrim.github.io/COSC-651-CORE/) for adapter and resource examples. Save your code and run outputs before a Colab runtime disconnects.
 
 ## Run the supplied checks
 
