@@ -6,22 +6,22 @@ Start from this repository before Week 1. Keep your work in your individual cour
 
 The [cosc-651-core package](https://pypi.org/project/cosc-651-core/) supplies the Claude Pro adapter and bundled public resources for the LangChain notebooks. The separate maintenance runtime is in `src/maintenance_course/`, with its fixtures in `data/` and checks in `tests/`. Use expected labels for evaluation, outside model requests. The tests check supplied infrastructure; passing them does not complete an assignment.
 
-| Week | Notebook | Student implementation |
-| --- | --- | --- |
-| 1 | [Three prompt versions](week-01/week-01.ipynb) | Prompt replies and comparisons in the notebook or your chosen files |
-| 2 | [A support agent that reads policy](week-02/COSC-651-Week-02-B.ipynb) | A policy tool |
-| 3 | [An agent that reviews its replies](week-03/COSC-651-Week-03-B.ipynb) | A critic and a review loop |
-| 4 | [Choosing tools for an agent](week-04/COSC-651-Week-04-B.ipynb) | Tools for the store's systems and a shortlist |
-| 5 | [An agent that remembers](week-05/COSC-651-Week-05-B.ipynb) | An MCP server that keeps notes |
-| 6 | [Finding out how good your agent is](week-06/COSC-651-Week-06-B.ipynb) | A grader, one improvement and a judge |
-| 7 | [An agent that plans before it acts](week-07/COSC-651-Week-07-B.ipynb) | Plan checks and the code that carries out a plan |
-| 8 | [A support team](week-08/COSC-651-Week-08-B.ipynb) | Triage, research, drafting and review agents |
+| Week | Demonstration | Lab notebook | Student implementation |
+| --- | --- | --- | --- |
+| 1 | [Claude Pro login](demonstrations/week-01.html) | [Three prompt versions](week-01/week-01.ipynb) | Prompt replies and comparisons in the notebook or your chosen files |
+| 2 | [Reading policy](demonstrations/week-02.html) | [A support agent that reads policy](week-02/COSC-651-Week-02-B.ipynb) | A policy tool |
+| 3 | [Reviewing a reply](demonstrations/week-03.html) | [An agent that reviews its replies](week-03/COSC-651-Week-03-B.ipynb) | A critic and a review loop |
+| 4 | [Checking a customer's claim](demonstrations/week-04.html) | [Choosing tools for an agent](week-04/COSC-651-Week-04-B.ipynb) | Tools for the store's systems and a shortlist |
+| 5 | [Reading notes through MCP](demonstrations/week-05.html) | [An agent that remembers](week-05/COSC-651-Week-05-B.ipynb) | An MCP server that keeps notes |
+| 6 | [Judging with policy evidence](demonstrations/week-06.html) | [Finding out how good your agent is](week-06/COSC-651-Week-06-B.ipynb) | A grader, one improvement and a judge |
+| 7 | [Planning before filing](demonstrations/week-07.html) | [An agent that plans before it acts](week-07/COSC-651-Week-07-B.ipynb) | Plan checks and the code that carries out a plan |
+| 8 | [One agent and a team](demonstrations/week-08.html) | [A support team](week-08/COSC-651-Week-08-B.ipynb) | Triage, research, drafting and review agents |
 
-Weeks 2 through 8 build one support agent for a store that sells event tickets, so keep each week's code. Each of those weeks also has a notebook ending in `A`, which is a demonstration and isn't graded. Those notebooks read the store's cases and policies from `cosc-651-core`.
+Weeks 2 through 8 build one support agent for a store that sells event tickets, so keep each week's code. Demonstrations use the `cosc-notebook-demo` format: one code cell at a time, with an explanatory diagram above it. They are ungraded HTML replays of actual code and recorded responses. Download a demonstration HTML file and open it in your browser; Run reveals saved output without calling Claude or AWS. The separate A demonstration notebooks are retired. Lab notebooks remain executable student work.
 
 ## Run the Claude Pro notebooks
 
-Open a weekly A/B notebook in Colab or local Jupyter and run its setup cells in order. Week 1 A tests the Claude Code login directly. Week 1 B and the Weeks 2 through 8 notebooks install the latest course package:
+Open a weekly lab notebook in Colab or local Jupyter and run its setup cells in order. Week 1 B and the Weeks 2 through 8 lab notebooks install the latest course package:
 
 ```python
 %pip install -q --upgrade "langchain>=1,<2" cosc-651-core
