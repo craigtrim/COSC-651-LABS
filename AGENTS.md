@@ -2,6 +2,14 @@
 
 This public repository contains the supplied support and unfinished student work for COSC-651. Weekly assignment instructions and the course rubric are delivered separately in Canvas.
 
+## Local repository relationships
+
+Craig's checkout is `D:\git\cosc\651\content\labs`, origin `https://github.com/craigtrim/COSC-651-LABS.git` (public). Read the parent workspace and course `AGENTS.md` files. Authored assignment pages, the shared rubric, and private instructor evidence belong in `../master`. The package students install is developed in `../core`. The private term record is `../../terms/2027-sp2`.
+
+Use the shared Python 3.11 interpreter at `../master/.venv/Scripts/python.exe` for local infrastructure checks; this checkout has no separate virtual environment. Master installs this repository editable as `../labs[course]`. Approved store data under `data/store/` is also bundled in `../core/src/cosc651_core/data/store/`; keep intended public-data changes consistent. These paths describe Craig's source workspace, not a requirement to bootstrap student notebooks from sibling checkouts.
+
+## Notebook and runtime rules
+
 - Keep shared support in `src/maintenance_course/`, public data in `data/`, tests in `tests/`, and unfinished weekly functions in `student_work/`. Each `week-NN/` contains its maintained notebook.
 - Preserve function signatures, case identifiers, scoring labels, tool boundaries, and decision budgets. Do not fill student TODOs during infrastructure maintenance.
 - Keep supplied baselines and scripted fixtures distinct from assessed student implementations and actual model runs.
