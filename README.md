@@ -1,8 +1,11 @@
-# COSC-651 Labs
+# COSC-651: Labs
 
-Student notebooks, unfinished implementation functions, supplied tools, and synthetic public data for COSC-651: Agentic AI at Maryville University.
+![Course](https://img.shields.io/badge/course-COSC--651-1f6feb)
+![Weeks](https://img.shields.io/badge/weeks-8-2da44e)
+![Python](https://img.shields.io/badge/python-3.11%20to%203.13-blue)
+![Notebooks](https://img.shields.io/badge/notebooks-Jupyter%20%7C%20Colab-f37626)
 
-Start from this repository before Week 1. Keep your work in your individual course repository and give the instructor access. The assigned lab, submission requirements, and course rubric in Canvas define the work to complete.
+Student notebooks, unfinished implementation functions, supplied tools, and synthetic public data for COSC-651: Agentic AI at Maryville University. Start from this repository before Week 1, keep your work in your own course repository, and give the instructor access. The lab, submission requirements and course rubric in Canvas define the work to complete.
 
 The [cosc-651-core package](https://pypi.org/project/cosc-651-core/) supplies the Claude Pro adapter and bundled public resources for the LangChain notebooks. The separate maintenance runtime is in `src/maintenance_course/`, with its fixtures in `data/` and checks in `tests/`. Use expected labels for evaluation, outside model requests. The tests check supplied infrastructure; passing them does not complete an assignment.
 
