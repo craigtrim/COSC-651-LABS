@@ -11,6 +11,7 @@ The [cosc-651-core package](https://pypi.org/project/cosc-651-core/) supplies th
 
 | Week | Demonstration | Lab notebook | Student implementation |
 | --- | --- | --- | --- |
+| 0 (optional) | None | [Create your Claude Pro token in Colab](https://colab.research.google.com/github/craigtrim/COSC-651-LABS/blob/main/week-00/COSC-651-Claude-Token.ipynb), for students who can't run `claude setup-token` in a terminal | None |
 | 1 | [Comparing prompt design and evidence](demonstrations/week-01.html) | [Three prompt versions](week-01/week-01.ipynb) | Prompt replies and comparisons in the notebook or your chosen files |
 | 2 | [Reading policy](demonstrations/week-02.html) | [A support agent that reads policy](week-02/COSC-651-Week-02-B.ipynb) | A policy tool |
 | 3 | [Reviewing a reply](demonstrations/week-03.html) | [An agent that reviews its replies](week-03/COSC-651-Week-03-B.ipynb) | A critic and a review loop |
@@ -20,6 +21,7 @@ The [cosc-651-core package](https://pypi.org/project/cosc-651-core/) supplies th
 | 7 | [Planning before filing](demonstrations/week-07.html) | [An agent that plans before it acts](week-07/COSC-651-Week-07-B.ipynb) | Plan checks and the code that carries out a plan |
 | 8 | [One agent and a team](demonstrations/week-08.html) | [A support team](week-08/COSC-651-Week-08-B.ipynb) | Triage, research, drafting and review agents |
 
+<!-- Week 0 token notebook: https://github.com/craigtrim/COSC-651-CORE/issues/1 -->
 Weeks 2 through 8 build one support agent for a store that sells event tickets, so keep each week's code. Demonstrations use the `cosc-notebook-demo` format: one code cell at a time, with an explanatory diagram above it. They are ungraded HTML replays of actual code and recorded responses. Download a demonstration HTML file and open it in your browser; Run reveals saved output without calling Claude or AWS. The separate A demonstration notebooks are retired. Lab notebooks remain executable student work.
 
 ## Run the Claude Pro notebooks
